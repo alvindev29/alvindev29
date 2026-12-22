@@ -1,8 +1,8 @@
-# `</>` CODE IS MY PASSION.
+# `</>` EL CÓDIGO ES MI PASIÓN.
 
-### 🔹 Not for money. Just for the love of creating.
+### 🔹 No por dinero, sino por el placer de crear.
 
-Software developer driven by curiosity, creativity and continuous learning.
+Desarrollador de software impulsado por la curiosidad, la creatividad y el aprendizaje continuo.
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
